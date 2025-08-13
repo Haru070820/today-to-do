@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>오늘의 할 일!</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+</head>
+<body>
+    <div id="wrapper-container">
+        <!-- 헤더 -->
+        <header id="main-header">
+            <div class="logo">
+                <img src="images/todolist.png" alt="오늘의 할 일! 로고">
+            </div>
+            <h1 class="title">오늘의 할 일!</h1>
+            
+            <div class="menu-wrapper">
+                <button id="menu-btn">
+                    <span class="material-symbols-outlined">menu</span>
+                </button>
+                <ul id="menu-list" class="hidden">
+                    <li><a href="#">지난 목표</a></li>
+                    <li><a href="#">설정</a></li>
+                </ul>
+            </div>
+        </header>
+
+        <!-- 나무 성장 영역 -->
+        <section id="tree-progress">
+            <!-- 나무 이미지 추가, 단계 표시 -->
+
+        </section>
+
+        <!-- 할 일 입력창 -->
+        <section id="todo-input">
+            <input type="text" id="todo-text" placeholder="할 일을 입력하세요.">
+            <button id="add-btn">추가</button>
+        </section>
+
+        <!-- 필터/정렬 -->
+        <section id="filter-bar">
+            <button data-filter="all">전체</button>
+            <button data-filter="active">미완료</button>
+            <button data-filter="complated">완료</button>
+            <button data-filter="priority">우선순위</button>
+        </section>
+
+        <!-- To do list -->
+        <section id="todo-list">
+            
+        </section>
+
+        <!-- Footer -->
+        <footer id="main-footer">
+
+        </footer>
+    </div>
+    
+     
+    <!-- Scripts -->
+     <script src="scripts/todo.js"></script>
+     <script src="scripts/menu.js"></script>
+</body>
+</html>
